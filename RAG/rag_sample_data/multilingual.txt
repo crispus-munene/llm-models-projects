@@ -1,0 +1,8 @@
+
+    Global Documentation Guidelines
+    ============================
+    English: Please follow the style guide
+    中文: 请遵守文体指南
+    日本語: スタイルガイドに従ってください
+    हिंदी: कृपया स्टाइल गाइड का पालन करें
+    

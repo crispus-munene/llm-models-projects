@@ -1,0 +1,38 @@
+[project]
+name = "llm-models"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.14.0",
+    "beautifulsoup4>=4.15.0",
+    "bitsandbytes>=0.49.2",
+    "chardet>=7.4.3",
+    "chromadb>=1.5.9",
+    "datasets>=5.0.0",
+    "evaluate>=0.4.6",
+    "flask>=3.1.3",
+    "gradio>=6.19.0",
+    "langchain>=1.3.11",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.3.3",
+    "langchain-text-splitters>=1.1.2",
+    "matplotlib>=3.11.0",
+    "notebook>=7.5.7",
+    "pandas>=3.0.3",
+    "pdf2image>=1.17.0",
+    "pdfplumber>=0.11.10",
+    "pypdf>=6.14.2",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.2.2",
+    "reportlab>=5.0.0",
+    "sacremoses>=0.1.1",
+    "sentence-transformers>=5.6.0",
+    "sentencepiece>=0.2.1",
+    "smolagents[litellm,toolkit]>=1.26.0",
+    "tiktoken>=0.13.0",
+    "tokenizers>=0.22.2",
+    "torch>=2.12.0",
+    "transformers>=5.12.1",
+]
